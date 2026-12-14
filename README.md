@@ -1,5 +1,4 @@
-<h1 align="center">Hi there, I'm Aleksandr</h1>
-<h3 align="center">Technical Lead · AI & LLM Systems · Ex-Game Developer · 10+ Years</h3>
+<h2 align="center">Technical Lead · AI & LLM Systems · Ex-Game Developer · 10+ Years</h2>
 
 <picture>
   <source srcset="Assets/Header.avif" type="image/avif">
